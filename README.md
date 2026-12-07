@@ -201,3 +201,9 @@ Excel Tables, XLOOKUP, Pivot Tables, Pivot Charts, Conditional Formatting, COUNT
 - [ ] Final project documentation
 
 **Current Status:** In Progress — Historical Financial Performance Analysis Completed.
+
+## Project Files
+
+- [Financial Datasets](data/)
+- [Excel Financial Analysis Workbook](excel/RetailNova_Financial_Analysis.xlsx)
+
